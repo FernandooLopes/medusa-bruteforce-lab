@@ -9,9 +9,9 @@ Laboratório de auditoria de segurança em ambiente controlado (Kali Linux + Met
 
 | Pasta | Cenário |
 |---|---|
-| [`ftp/`](ftp/) | Reconhecimento (ip a, ping, nmap) + força bruta em FTP |
-| [`dvwa/`](dvwa/) | Automação de tentativas no formulário de login web |
-| [`nmb/`](nmb/) | Ambiente corporativo mal configurado: enumeração de usuários (enum4linux) + password spraying em SMB |
+| [`images/ftp/`](images/ftp/) | Reconhecimento (ip a, ping, nmap) + força bruta em FTP |
+| [`images/dvwa/`](images/dvwa/) | Automação de tentativas no formulário de login web |
+| [`images/nmb/`](images/nmb/) | Ambiente corporativo mal configurado: enumeração de usuários (enum4linux) + password spraying em SMB |
 | `usuarios.txt` / `senhas.txt` | Wordlists usadas em todos os cenários |
 
 Cada pasta tem seu próprio README com comando, resultado real e print.
